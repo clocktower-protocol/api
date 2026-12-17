@@ -54,7 +54,8 @@
     "launch-editor": ">=2.14.2 <3",
     "zod": "$zod",
     "abitype": ">=1.0.10",
-    "vite": ">=8.2.3"
+    "vite": ">=8.2.3",
+    "semver@^6": ">=6.3.2 <7"
   },
   "allowScripts": {
     "esbuild": true,
