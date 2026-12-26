@@ -37,7 +37,7 @@
     "@hono/node-server": ">=2.1.11 <3",
     "esbuild": "0.28.1",
     "undici": ">=7.30.1 <8",
-    "axios": ">=1.20.0 <2",
+    "axios": ">=1.21.0 <2",
     "ws": ">=8.23.0 <9",
     "cross-spawn": ">=7.1.1 <8",
     "browserslist": ">=4.28.7 <5",
@@ -54,7 +54,7 @@
     "launch-editor": ">=2.14.2 <3",
     "zod": "$zod",
     "abitype": ">=1.0.10",
-    "vite": ">=8.2.3",
+    "vite": ">=8.3.7 <9",
     "semver@^6": ">=6.3.2 <7"
   },
   "allowScripts": {
